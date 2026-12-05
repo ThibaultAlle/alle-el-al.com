@@ -21,6 +21,15 @@ type NewsItem = {
 
 const newsItems: NewsItem[] = [
   {
+    date: "4 December 2026",
+    title:
+      "Our Paper on Photoaffinity Labeling of Schistosoma mansoni Tubulin Is Accepted in RSC Chemical Biology",
+    summary:
+      "We built a photoaffinity probe that captures tubulin inside living Schistosoma mansoni worms. It opens a route to validating drug targets directly in parasites.",
+    fullText:
+      "Treatment of schistosomiasis relies on a single drug, praziquantel, and the discovery of new anti-schistosomal small molecules most often relies on phenotypic whole-organism screening. A triazolopyrimidine diazirine photoaffinity probe labeled tubulin in living ex vivo adult Schistosoma mansoni, and that labeling was competed by a photostable analog in living worms but not in lysates. Data-independent acquisition proteomics identified α- and β-tubulin among the competed proteins, and docking and molecular dynamics point to the α–β tubulin interface at the vinca and seventh sites — a demonstration of photoaffinity labeling in a living metazoan parasite.\n\nRead the paper here: https://doi.org/10.1039/D5CB00322A",
+  },
+  {
     date: "August 2026",
     title: "A New Doctor",
     summary:
